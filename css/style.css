@@ -1,0 +1,517 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f8f4;
+    color: #333;
+    padding-top: 56px; /* Evita que el menú fijo tape el inicio de la portada */
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+    color: #0b5d1e;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+/* TEXTO */
+p {
+    font-size: 20px;
+    color: #555;
+}
+
+/* BANNER PRINCIPAL */
+.hero {
+    min-height: 100vh;
+    padding-top: 120px;
+    padding-bottom: 60px;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../imagenes/mercado.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-contenido {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero h3 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* TARJETA DEL EQUIPO */
+.tarjeta-equipo {
+    background: white;
+    color: #333;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 650px;
+    margin: 35px auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.tarjeta-equipo p {
+    font-size: 20px;
+    color: #333;
+}
+
+.hero-contenido {
+    padding-top: 40px;
+}
+
+/* SECCIÓN PROYECTO */
+#proyecto {
+    background: white;
+}
+
+#proyecto h2 {
+    color: #0b5d1e;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+#proyecto h3 {
+    color: #0b5d1e;
+    font-weight: 600;
+}
+
+#proyecto p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+#proyecto .card {
+    border: none;
+    border-radius: 20px;
+    background: #f1f8f1;
+}
+
+/* DIAGNÓSTICO SANITARIO */
+#diagnostico h2 {
+    color: #0b5d1e;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.diagnostico-card {
+    border: none;
+    border-radius: 20px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.diagnostico-card:hover {
+    transform: translateY(-10px);
+}
+
+.diagnostico-card h4 {
+    color: #0b5d1e;
+    margin-top: 20px;
+}
+
+.icono {
+    font-size: 45px;
+    color: #ff9800;
+}
+
+.porcentaje {
+    font-size: 55px;
+    font-weight: bold;
+    color: #0b5d1e;
+}
+
+/* PORTAL COMERCIAL */
+#comercial {
+    background: #f8fff8;
+}
+
+#comercial h2 {
+    color: #0b5d1e;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.producto-card {
+    border: none;
+    border-radius: 20px;
+    overflow:hidden;
+    transition: 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-10px);
+}
+
+.producto-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.producto-card h4 {
+    color: #0b5d1e;
+    font-weight: bold;
+}
+
+/* SELLO DE CONFIANZA */
+.confianza {
+    background: #e8f5e9;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #0b5d1e;
+    font-weight: 600;
+}
+
+/* CATEGORIAS COMERCIALES */
+.categoria-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.categoria-card:hover {
+    transform: translateY(-10px);
+}
+
+.categoria-card img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.puesto-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.puesto-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.puesto-card h4 {
+    color: #0b5d1e;
+    font-weight: bold;
+}
+
+/* PORTAL COMERCIAL NUEVO */
+.categoria-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.categoria-card:hover {
+    transform: translateY(-8px);
+}
+
+.categoria-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.puesto-mini {
+    background: #f1f8f1;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.puesto-mini strong {
+    color: #0b5d1e;
+    font-size: 18px;
+}
+
+/* PORTAL INOCUIDAD */
+.inocuidad-card {
+    border: none;
+    border-radius: 20px;
+    height: 100%;
+}
+
+.inocuidad-card h3 {
+    font-weight: 700;
+}
+
+.resultado-cloro {
+    background: #e8f5e9;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.resultado-cloro p {
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+.resultado-cloro b {
+    color: #0b5d1e;
+    font-size: 20px;
+}
+
+/* GUIA CARNE */
+.card {
+    border-radius: 20px;
+}
+
+.card h3 {
+    font-weight: 700;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.card li {
+    margin-bottom: 8px;
+}
+
+/* FICHAS DE PRODUCTOS */
+.ficha-producto {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.ficha-producto:hover {
+    transform: translateY(-10px);
+}
+
+.ficha-producto img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.ficha-producto h3 {
+    font-size: 24px;
+    color: #0b5d1e;
+}
+
+.ficha-producto p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* SIMULADOR TEMPERATURA */
+.temperatura-card {
+    border-radius: 25px;
+    border: none;
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+#valorTemperatura {
+    font-size: 48px;
+    font-weight: 800;
+    transition: color 0.3s ease;
+}
+
+#temperatura {
+    height: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#estadoTemperatura {
+    border-radius: 15px;
+    padding: 20px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+/* DESIGN: DESAFÍO LAVADO DE MANOS */
+.lavado-card {
+    border-radius: 25px;
+    border: none;
+}
+
+.paso {
+    min-height: 75px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-width: 2px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: all 0.2s ease-in-out;
+}
+
+.paso:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(25, 135, 84, 0.2);
+}
+
+.paso:disabled {
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+/* DESIGN: TRIVIA INTERACTIVA SANITARIA */
+.trivia-card {
+    border-radius: 25px;
+    border: none;
+    background: #ffffff;
+}
+
+.opciones-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.opcion-item {
+    display: block;
+    padding: 15px 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    border: 2px solid #e9ecef;
+    border-radius: 15px;
+    background: #f8f9fa;
+    transition: all 0.2s ease-in-out;
+}
+
+.opcion-item:hover {
+    background: #eefcf2;
+    border-color: #198754;
+    transform: translateX(5px);
+}
+
+/* Resalta la opción que el usuario seleccionó */
+.opcion-item:has(input:checked) {
+    background: #d1e7dd;
+    border-color: #198754;
+    color: #0f5132;
+    font-weight: 700;
+}
+
+.opcion-item input[type="radio"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+    accent-color: #198754;
+}
+
+/* BIBLIOTECA */
+.recurso-card {
+    border: none;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.recurso-card:hover {
+    transform: translateY(-10px);
+}
+
+.recurso-card h3 {
+    font-size: 45px;
+}
+
+.recurso-card h4 {
+    color: #0b5d1e;
+    font-weight: 700;
+}
+/* FUERZA EL DISEÑO HORIZONTAL EN CONTENEDORES BOOTSTRAP */
+#diagnostico .row, 
+#comercial .row, 
+.py-5 .row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    flex-direction: row !important;
+}
+
+#diagnostico .col-md-4, 
+#comercial .col-md-4, 
+.py-5 .col-md-4 {
+    flex: 0 0 auto !important;
+    width: 33.33333333% !important;
+}
+
+#inocuidad .col-md-6 {
+    flex: 0 0 auto !important;
+    width: 50% !important;
+}
+
+/* RESPONSIVO: Si se ve en celular, que vuelva a ser uno debajo del otro */
+@media (max-width: 768px) {
+    #diagnostico .col-md-4, 
+    #comercial .col-md-4, 
+    .py-5 .col-md-4,
+    #inocuidad .col-md-6 {
+        width: 100% !important;
+    }
+}
+/* CAPACITACIÓN */
+
+.recurso-card{
+
+border-radius:20px;
+transition:0.3s;
+
+}
+
+
+.recurso-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+.icono-recurso{
+
+font-size:50px;
+margin-bottom:15px;
+
+}
+/* CAPACITACION */
+
+.recurso-card{
+
+border-radius:20px;
+transition:0.3s;
+
+}
+
+
+.recurso-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+}
